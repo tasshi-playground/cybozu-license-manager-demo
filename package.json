@@ -1,0 +1,22 @@
+{
+  "name": "license-manager-demo",
+  "private": true,
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "extract": "license-manager extract --json"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@cybozu/license-manager": "^1.4.0"
+  },
+  "dependencies": {
+    "apache-arrow": "^21.0.0",
+    "cordova-lib": "^12.0.2",
+    "thrift": "^0.22.0"
+  }
+}
